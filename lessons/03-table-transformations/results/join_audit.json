@@ -1,0 +1,8 @@
+{
+  "decisions_rows": 6830,
+  "partial_lookup_rows": 469,
+  "left_join_rows": 6830,
+  "unmatched_count": 25,
+  "expected_relationship": "many_to_one",
+  "note": "Учебная неполная копия справочника"
+}
